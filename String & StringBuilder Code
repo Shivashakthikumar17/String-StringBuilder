@@ -1,0 +1,7 @@
+==>String :
+String text ="Tenkasi"; // this one create new memory in the heap
+text = text + "Welcomes You"; // This one create new memory in the heap.
+
+==>StringBuilder :
+StringBuilder text = new StringBuilder("Tenkasi"); //It creates new memory in Heap
+text.append("Welcomes You"); // Both are stored in same memory location
